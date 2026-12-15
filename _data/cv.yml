@@ -1,0 +1,136 @@
+cv:
+  name: Vedanth Kallakuri
+  label: M.S.E. Student, Computer Science
+  email: vkallaku@umich.edu
+  location: Ann Arbor, MI
+  image: ""
+  summary: Graduate researcher at the University of Michigan working on computer vision, multimodal learning, and robotics.
+
+  social_networks:
+    - network: GitHub
+      username: vedanthkallakuri
+    - network: LinkedIn
+      username: vedanthk
+
+  sections:
+    Education:
+      - institution: University of Michigan, Ann Arbor
+        location: Ann Arbor, MI
+        area: Computer Science
+        studyType: M.S.E.
+        start_date: 2026-08
+        end_date: 2027-05
+      - institution: University of Michigan, Ann Arbor
+        location: Ann Arbor, MI
+        area: Computer Science (Minor in Music)
+        studyType: B.S.E., Summa Cum Laude
+        start_date: 2023-08
+        end_date: 2026-08
+        score: "3.88/4.00"
+
+    Experience:
+      - company: ROAHM Lab, University of Michigan Robotics
+        position: Graduate Researcher (PI Ram Vasudevan, Talia Moore)
+        location: Ann Arbor, MI
+        start_date: 2026-08
+        end_date: present
+        highlights:
+          - Fine-tuned ViTPose on synthetic biplanar jerboa X-ray video to predict 22 skeletal joints at 1.31px mean error, outperforming SLEAP and DeepLabCut by 58% and 90%.
+          - Improved NeRF-based refinement of 3D skeletal poses using a differentiable X-ray rendering loss against real biplanar X-rays.
+          - Generalized the synthetic data pipeline to create large-scale labeled training data for new animal species.
+      - company: Barton Research Group, University of Michigan Robotics
+        position: Graduate Researcher (PI Kira Barton)
+        location: Ann Arbor, MI
+        start_date: 2026-08
+        end_date: present
+        highlights:
+          - Developed software for a multi-input battery testbed varying current, pressure, and temperature, with time-varying schedules and closed-loop dependencies.
+          - Tested lithium-ion batteries across varying current and pressure to study degradation.
+      - company: Ithaka Harbors (Stewardship)
+        position: Software Engineering Intern
+        location: Ann Arbor, MI
+        start_date: 2026-06
+        end_date: 2026-08
+        highlights:
+          - Benchmarked 8 LLMs on metadata generation, finding an equal-quality model 80% cheaper than production.
+          - Shipped GraphQL user-management features, reducing navigation by 30 seconds and UI duplication by 30%.
+      - company: Field Robotics Group (FroG), University of Michigan Robotics
+        position: Undergraduate Researcher (PI Katie Skinner)
+        location: Ann Arbor, MI
+        start_date: 2024-09
+        end_date: 2026-07
+        highlights:
+          - Developed a three-stage fish segmentation pipeline (point-label tracker, LLM trajectory descriptions prompting a language-based segmentation model, optical-flow mask refinement), cutting labeling time from 2 min to 30 s per image.
+          - Benchmarked baselines for FishDetector-R1, a multimodal LLM fine-tuned with GRPO on point-label rewards, improving AP by 20% and mIoU by 10%.
+          - Replicated an unsupervised optical-flow method to generate pseudo-labels for training SOLOv2.
+      - company: Ithaka Harbors (JSTOR)
+        position: Software Engineering Intern
+        location: Ann Arbor, MI
+        start_date: 2025-06
+        end_date: 2025-08
+        highlights:
+          - A/B tested JSTOR.org AI Research Tool variants, increasing engagement by 25%.
+          - Built Spring Boot PDF-highlighting APIs and improved screen-reader compatibility.
+      - company: LIVE Lab, University of Michigan Civil and Environmental Engineering
+        position: Undergraduate Researcher (PI Vineet Kamat)
+        location: Ann Arbor, MI
+        start_date: 2023-08
+        end_date: 2024-09
+        highlights:
+          - Built an LLM-based pipeline to extract action data from construction training videos, creating 130+ labeled actions.
+          - Developed an interactive knowledge-graph dashboard of a robot's planned actions, increasing reported worker trust by more than 60%.
+
+    Publications:
+      - title: Weakly Supervised Fish Segmentation through Point-Supervised Tracking and Motion-Informed Language
+        authors:
+          - Vedanth Kallakuri
+          - Katie Skinner
+        publisher: IEEE OCEANS 2026
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2610.29047
+      - title: "FishDetector-R1: Unified MLLM-based Framework with Reinforcement Fine-Tuning for Weakly Supervised Fish Detection, Segmentation, and Counting"
+        authors:
+          - Yi Liu
+          - Jingyu Song
+          - Vedanth Kallakuri
+          - Katie Skinner
+        publisher: WACV 2027 Workshop on Maritime Computer Vision (MaCVi), to appear Jan 2027
+        releaseDate: 2027-01
+        url: https://arxiv.org/abs/2512.05996
+
+    Awards:
+      - title: Best in Track, AI Track, UMich CSE Symposium
+        date: 2026-04
+        awarder: University of Michigan CSE
+      - title: Stamps Scholar ($10,400 research funding)
+        date: 2025-05
+        awarder: Stamps Scholars Program
+      - title: James B. Angell Scholar
+        date: 2025-02
+        awarder: University of Michigan
+      - title: Tau Beta Pi Merit Scholarship
+        date: 2024-08
+        awarder: University of Michigan
+      - title: Outstanding Student of the Year
+        date: 2023-03
+        awarder: Engineering Society of Detroit
+      - title: National Merit Scholarship
+        date: 2023-03
+        awarder: National Merit Scholarship Program
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, C++, C, Java, JavaScript, HTML/CSS, SQL"
+      - name: ML / Data
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, PySpark, CUDA, OpenCV, NumPy, Pandas"
+      - name: Frameworks
+        icon: fa-solid fa-layer-group
+        keywords: "React, Vue, Flask"
+      - name: Tools
+        icon: fa-solid fa-wrench
+        keywords: "Node.js, Express, Git, Docker, Linux"
+      - name: Cloud / DB
+        icon: fa-solid fa-cloud
+        keywords: "AWS, MySQL, MongoDB"
