@@ -69,10 +69,7 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "news-fishdetector-r1-is-on-arxiv-and-accepted-to-the-wacv-2027-workshop-on-maritime-computer-vision-macvi",
-          title: 'FishDetector-R1 is on arXiv and accepted to the WACV 2027 Workshop on Maritime...',
-          description: "",
-          section: "News",},{id: "news-won-best-in-ai-track-at-the-umich-cse-undergraduate-research-symposium",
+      },{id: "news-won-best-in-ai-track-at-the-umich-cse-undergraduate-research-symposium",
           title: 'Won Best in AI Track at the UMich CSE Undergraduate Research Symposium.',
           description: "",
           section: "News",},{id: "news-joined-ithaka-harbors-stewardship-as-a-software-engineering-intern",
@@ -87,26 +84,39 @@ ninja.data = [{
           section: "News",},{id: "news-presented-our-fish-segmentation-paper-at-ieee-oceans-2026",
           title: 'Presented our fish segmentation paper at IEEE OCEANS 2026.',
           description: "",
+          section: "News",},{id: "news-fishdetector-r1-was-accepted-to-the-wacv-2027-workshop-on-maritime-computer-vision-macvi",
+          title: 'FishDetector-R1 was accepted to the WACV 2027 Workshop on Maritime Computer Vision (MaCVi)....',
+          description: "",
           section: "News",},{id: "projects-classification-guided-adaptive-diffusion-purification",
           title: 'Classification-Guided Adaptive Diffusion Purification',
-          description: "Sep 2026",
+          description: "Predicting per-image diffusion noise levels for robust classification (Sep 2026)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_diffusion/";
-            },},{id: "projects-reward-based-underwater-vlm-depth-reasoning",
-          title: 'Reward-Based Underwater VLM Depth Reasoning',
-          description: "Aug 2026",
+            },},{id: "projects-weakly-supervised-fish-segmentation",
+          title: 'Weakly Supervised Fish Segmentation',
+          description: "Dense fish masks from point labels only. IEEE OCEANS 2026.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_underwater_vlm/";
+              window.location.href = "/projects/2_weakly_supervised_fish_seg/";
+            },},{id: "projects-self-supervised-fish-segmentation-replication",
+          title: 'Self-Supervised Fish Segmentation Replication',
+          description: "Replicating Saleh et al.&#39;s self-supervised fish tracking and segmentation, which has no released code.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_self_sup_replication/";
+            },},{id: "projects-underwater-vlm-depth-reasoning",
+          title: 'Underwater VLM Depth Reasoning',
+          description: "Fine-tuning a VLM with SFT and GRPO for underwater spatial reasoning (Aug 2026).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_spatio_sea_vlm/";
             },},{id: "projects-foundai-mhacks-2024",
           title: 'FoundAI (MHacks 2024)',
-          description: "Winner, Best Use of MongoDB",
+          description: "Lost-and-found app matching lost items to found items with ResNet18. Winner, Best Use of MongoDB.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_foundai/";
+              window.location.href = "/projects/5_foundai/";
             },},{id: "projects-autonomous-robotic-vehicle-team",
           title: 'Autonomous Robotic Vehicle Team',
-          description: "University of Michigan, Aug 2023",
+          description: "OpenCV lane and edge detection, University of Michigan (Aug 2023).",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_arv/";
+              window.location.href = "/projects/6_arv/";
             },},{
         id: 'social-cv',
         title: 'CV',
