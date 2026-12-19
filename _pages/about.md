@@ -7,7 +7,7 @@ subtitle: M.S.E. student in Computer Science · University of Michigan, Ann Arbo
 profile:
   align: right
   more_info: >
-    <p>Robotics &amp; Computer Science</p>
+    <p>Computer Science</p>
     <p>University of Michigan</p>
     <p>Ann Arbor, MI</p>
 
@@ -23,7 +23,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a first-year M.S.E. student in Computer Science at the **University of Michigan**, where I also completed my B.S.E. (Summa Cum Laude, minor in Music). I'm a graduate researcher in the [ROAHM Lab](https://roahm.engin.umich.edu/) (advised by Ram Vasudevan and Talia Moore) and the Barton Research Group (Kira Barton).
+I’m a first-year M.S.E. student in Computer Science at the **University of Michigan**, where I also completed my B.S.E. in Computer Science (*Summa Cum Laude*, minor in Music). I’m currently a graduate researcher in the [ROAHM Lab](https://roahm.engin.umich.edu/) (advised by Ram Vasudevan and Talia Moore) and the Barton Research Group (Kira Barton).
 
 ## Research interests
 
