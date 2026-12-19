@@ -1,0 +1,32 @@
+{% comment %}
+  Local override of the theme's project card.
+  - redirect: <url>  -> card links straight to that URL (e.g. a GitHub repo)
+  - no_page: true    -> card is not a link at all
+  - otherwise        -> card links to the project's description page
+{% endcomment %}
+{% assign card_link = nil %}
+{% if project.redirect %}
+  {% assign card_link = project.redirect %}
+{% elsif project.no_page != true %}
+  {% assign card_link = project.url | relative_url %}
+{% endif %}
+<div class="col">
+  {% if card_link %}<a href="{{ card_link }}"{% if project.redirect %} target="_blank" rel="noopener"{% endif %}>{% endif %}
+    <div class="card h-100 {% if card_link %}hoverable{% endif %}">
+      {% if project.img %}
+        {%
+          include figure.liquid
+          loading="eager"
+          path=project.img
+          sizes = "250px"
+          alt="project thumbnail"
+          class="card-img-top"
+        %}
+      {% endif %}
+      <div class="card-body">
+        <h2 class="card-title">{{ project.title }}</h2>
+        <p class="card-text">{{ project.description }}</p>
+      </div>
+    </div>
+  {% if card_link %}</a>{% endif %}
+</div>
