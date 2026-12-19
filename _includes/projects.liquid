@@ -12,7 +12,7 @@
 {% endif %}
 <div class="col">
   {% if card_link %}<a href="{{ card_link }}"{% if project.redirect %} target="_blank" rel="noopener"{% endif %}>{% endif %}
-    <div class="card h-100 {% if card_link %}hoverable{% endif %}">
+    <div class="card h-100 {% if card_link %}hoverable{% endif %}" style="position:relative;">
       {% if project.img %}
         {%
           include figure.liquid
@@ -26,14 +26,14 @@
       {% comment %} Corner badge: GitHub icon = repo, page icon = written description, none = no link {% endcomment %}
       {% if project.redirect %}
         {% if project.redirect contains "github.com" %}
-          <span class="project-badge" style="position:absolute;top:10px;right:12px;font-size:1.3rem;opacity:.75;" title="Opens GitHub repository"><i class="fa-brands fa-github"></i></span>
+          <span class="project-badge" style="position:absolute;bottom:10px;right:14px;font-size:1.3rem;opacity:.75;" title="Opens GitHub repository"><i class="fa-brands fa-github"></i></span>
         {% else %}
-          <span class="project-badge" style="position:absolute;top:10px;right:12px;font-size:1.1rem;opacity:.75;" title="Opens external link"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <span class="project-badge" style="position:absolute;bottom:10px;right:14px;font-size:1.1rem;opacity:.75;" title="Opens external link"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
         {% endif %}
       {% elsif card_link %}
-        <span class="project-badge" style="position:absolute;top:10px;right:12px;font-size:1.2rem;opacity:.75;" title="Opens written description"><i class="fa-solid fa-file-lines"></i></span>
+        <span class="project-badge" style="position:absolute;bottom:10px;right:14px;font-size:1.2rem;opacity:.75;" title="Opens written description"><i class="fa-solid fa-file-lines"></i></span>
       {% endif %}
-      <div class="card-body">
+      <div class="card-body"{% if card_link %} style="padding-bottom:2.6rem;"{% endif %}>
         <h2 class="card-title">{{ project.title }}</h2>
         <p class="card-text">{{ project.description }}</p>
       </div>
